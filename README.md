@@ -36,3 +36,7 @@ This application is currently considered feature-complete and stable. No feature
 ## Acknowledgements
 
 * The MiSTer Community
+
+## AI Disclosure
+
+No AI was used in development.
